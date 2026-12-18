@@ -184,12 +184,14 @@ const template = (page) => `<!DOCTYPE html>
   <meta name="author" content="Morbi Tiles">
   <meta name="robots" content="index, follow">
   
+  <link rel="canonical" href="https://www.morbitiles.shop/${page.filename.replace('.html', '')}">
+  
   <!-- Open Graph / Social Meta Tags -->
   <meta property="og:title" content="${page.title} - Morbi Tiles">
   <meta property="og:description" content="${page.desc}">
-  <meta property="og:image" content="https://www.morbitiles.store${page.image}">
+  <meta property="og:image" content="https://www.morbitiles.shop${page.image}">
   <meta property="og:type" content="product">
-  <meta property="og:url" content="https://www.morbitiles.store/${page.filename}">
+  <meta property="og:url" content="https://www.morbitiles.shop/${page.filename.replace('.html', '')}">
   <meta property="og:site_name" content="Morbi Tiles">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
